@@ -793,7 +793,7 @@ class Isa7(object):
 
         for a in ('FC_RADIUS', 'pole_pairs', 'poles_sim', 'move_action',
                   'layers', 'coil_span', 'delta_node_angle', 'speed',
-                  'MAGN_TEMPERATURE', 'BR_TEMP_COEF', 'slots'
+                  'MAGN_TEMPERATURE', 'BR_TEMP_COEF', 'slots',
                   'MA_SPEZ_WEIGHT', 'CU_SPEZ_WEIGHT',
                   'move_extern'):
             try:
